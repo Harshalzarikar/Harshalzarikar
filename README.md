@@ -9,14 +9,7 @@
   Real-time voice · retrieval with citations · multi-agent workflows
 </p>
 
-<p align="center">
-  <a href="https://vocal-frontend-hmmu.onrender.com/"><strong>Live demo</strong></a>
-  &nbsp;·&nbsp;
-  
-  <a href="https://www.linkedin.com/in/harshal-zarikar-182536209/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://lnkd.in/p/dRYuWikT"><strong>RAG post</strong></a>
-</p>
+<p align="center"><a href="https://vocal-frontend-hmmu.onrender.com/"><strong>Live demo</strong></a> &nbsp;·&nbsp; <a href="https://lnkd.in/p/dRYuWikT"><strong>RAG post</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/harshal-zarikar-182536209/"><strong>LinkedIn</strong></a></p>
 
 ---
 
@@ -64,4 +57,4 @@ Inbound sales mail runs through a small team of agents: classify it, research th
 
 ## Contact
 
-[vocal-frontend-hmmu.onrender.com](https://vocal-frontend-hmmu.onrender.com/) · [linkedin.com/in/harshal-zarikar-182536209](https://www.linkedin.com/in/harshal-zarikar-182536209/) · [RAG post](https://lnkd.in/p/dRYuWikT)
+[Live demo](https://vocal-frontend-hmmu.onrender.com/) · [RAG post](https://lnkd.in/p/dRYuWikT) · [LinkedIn](https://www.linkedin.com/in/harshal-zarikar-182536209/)
