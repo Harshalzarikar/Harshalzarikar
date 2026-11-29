@@ -1,50 +1,68 @@
-<div align="center">
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/92502296?v=4" width="112" alt="Harshal Zarikar" />
+</p>
 
-# Harshal Zarikar
+<h1 align="center">Harshal Zarikar</h1>
 
-**I build production AI systems — real-time voice agents, retrieval pipelines, and multi-agent workflows.**
+<p align="center">
+  <strong>AI engineer.</strong> I build products people can talk to, search, and trust.<br/>
+  Real-time voice · retrieval with citations · multi-agent workflows
+</p>
 
-Python · FastAPI · React · LiveKit · LangGraph · RAG
-
-[GitHub](https://github.com/Harshalzarikar) · [LinkedIn](https://www.linkedin.com/in/harshalzarikar) · [Finance RAG demo](https://huggingface.co/spaces/zarikarharry1412/finance-rag-api) · [Voice demo](https://voice-agent-1-cvzd.onrender.com/)
-
-</div>
+<p align="center">
+  <a href="https://huggingface.co/spaces/zarikarharry1412/finance-rag-api"><strong>Finance RAG demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://voice-agent-1-cvzd.onrender.com/"><strong>Voice demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/harshalzarikar"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:92502296+Harshalzarikar@users.noreply.github.com"><strong>GitHub</strong></a>
+</p>
 
 ---
 
-## What I work on
+I ship Python services and React front ends that have to survive a real user: live audio, answers that cite a source, and tools the model is only allowed to call when the input checks out. Open to full-time roles and contract work.
 
-I ship AI products that have to survive a real user: live audio, grounded answers, and tools the model is allowed to call. Most of the public work is Python services with a React front end, tests, and a deploy path.
+## Featured work
 
-- **Voice.** Browser audio over WebRTC, speech-to-text, a language model, and speech back in one turn — with barge-in, booking tools, and latency measured on a live call.
-- **Retrieval.** Layout-aware PDF ingestion, hybrid keyword and vector search, reranking, citations, and a cache that cannot leak across tenants.
-- **Agents.** Graphs that classify, research, draft, and refuse a bad answer instead of inventing one.
+### [Custom Voice Agent](https://github.com/Harshalzarikar/custom-voice-agent)
 
-## Selected projects
+A browser desk you can talk to. One agent answers from a document. Another books a hospital visit: it checks open times, waits for a name and a 10-digit phone number, encrypts that number, and will not give the same slot to two patients.
 
-| Project | What it is |
+A recorded booking call is in the repo, with per-turn latency from speech end to the first audio of the reply. Barge-in cancels audio already in flight. A misheard phone number is refused instead of saved.
+
+`LiveKit` `Deepgram` `Groq` `FastAPI` `React` `WebRTC`
+
+### [Quantitative Finance RAG](https://github.com/Harshalzarikar/finance-rag)
+
+Ask a question over quantitative finance papers and get an answer that cites the passage, or a refusal when nothing is relevant enough. PDFs are parsed with layout awareness, split into parent and child chunks, and retrieved with keyword search fused with vectors, then reranked.
+
+Tenants stay isolated across the database, the vector store, and a semantic cache, so one firm cannot be served another firm's answer.
+
+[Live demo](https://huggingface.co/spaces/zarikarharry1412/finance-rag-api) · `FastAPI` `Qdrant` `Postgres` `Redis` `React`
+
+### [Sales email agent](https://github.com/Harshalzarikar/sales-agent)
+
+Inbound sales mail runs through a small team of agents: classify it, research the company, draft a reply grounded in that research, then pass a verifier that can send the draft back for another pass. Spam stops. Complaints take a different path.
+
+`LangGraph` `FastAPI` `React` `Docker` `GitHub Actions`
+
+## More work
+
+| | |
 | --- | --- |
-| [**Custom Voice Agent**](https://github.com/Harshalzarikar/custom-voice-agent) | LiveKit voice desk. A hospital agent books a visit, encrypts the phone number, and will not double-book the same slot. Includes a recorded call and per-turn latency. |
-| [**Quantitative Finance RAG**](https://github.com/Harshalzarikar/finance-rag) | RAG over research papers: parent/child chunks, BM25 + Qdrant, cross-encoder rerank, fail-closed citations, tenant-scoped semantic cache. [Live space](https://huggingface.co/spaces/zarikarharry1412/finance-rag-api). |
-| [**Beaver / sales agent**](https://github.com/Harshalzarikar/sales-agent) | LangGraph pipeline that classifies inbound email, researches the company, drafts a reply, and loops a verifier before anything is sent. FastAPI, React, Docker, CI. |
-| [**Interview assistant**](https://github.com/Harshalzarikar/interview_assistant) | Real-time voice mock interviews (LiveKit + Groq) with a scored report: communication, technical depth, problem solving, clarity, and confidence. |
-| [**Pascal scene editor**](https://github.com/Harshalzarikar/pasc-editor) | Natural-language prompts become a 3D building in the Pascal editor by calling its MCP tools from a FastAPI loop. |
-| [**VoiceAI**](https://github.com/Harshalzarikar/voice-agent) | Earlier real-time voice platform: custom agent personalities, JWT auth, Django + FastAPI + React. [Demo](https://voice-agent-1-cvzd.onrender.com/). |
+| [**Interview assistant**](https://github.com/Harshalzarikar/interview_assistant) | Live voice mock interviews. After the call, a report scores communication, technical depth, problem solving, clarity, and confidence. |
+| [**VoiceAI**](https://github.com/Harshalzarikar/voice-agent) | Earlier voice platform where each agent keeps its own personality. [Demo](https://voice-agent-1-cvzd.onrender.com/) · Django, FastAPI, React. |
 
 ## Stack
 
-**Languages** — Python, TypeScript, JavaScript, SQL
-
-**Backend** — FastAPI, Django, Postgres, Redis, Qdrant, Celery
-
-**AI** — Groq, LiveKit, Deepgram, LangGraph, hybrid RAG, tool calling
-
-**Frontend** — React, Vite
-
-**Delivery** — Docker, GitHub Actions, Render
+| | |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, SQL |
+| **Services** | FastAPI, Django, Postgres, Redis, Qdrant |
+| **AI** | LiveKit, Deepgram, Groq, LangGraph, hybrid RAG, tool calling |
+| **Product** | React, Vite, Docker, GitHub Actions, Render |
 
 ## Contact
-
-Open to roles and contract work building voice, RAG, and agent products.
 
 [linkedin.com/in/harshalzarikar](https://www.linkedin.com/in/harshalzarikar) · [github.com/Harshalzarikar](https://github.com/Harshalzarikar)
