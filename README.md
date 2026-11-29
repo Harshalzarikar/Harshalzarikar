@@ -12,8 +12,7 @@
 <p align="center">
   <a href="https://vocal-frontend-hmmu.onrender.com/"><strong>Live demo</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://voice-agent-1-cvzd.onrender.com/"><strong>Voice demo</strong></a>
-  &nbsp;·&nbsp;
+  
   <a href="https://www.linkedin.com/in/harshal-zarikar-182536209/"><strong>LinkedIn</strong></a>
   &nbsp;·&nbsp;
   <a href="https://lnkd.in/p/dRYuWikT"><strong>RAG post</strong></a>
