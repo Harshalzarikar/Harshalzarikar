@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/spaces/zarikarharry1412/finance-rag-api"><strong>Finance RAG demo</strong></a>
+  <a href="https://vocal-frontend-hmmu.onrender.com/"><strong>Live demo</strong></a>
   &nbsp;·&nbsp;
   <a href="https://voice-agent-1-cvzd.onrender.com/"><strong>Voice demo</strong></a>
   &nbsp;·&nbsp;
@@ -29,7 +29,7 @@ A browser desk you can talk to. One agent answers from a document. Another books
 
 A recorded booking call is in the repo, with per-turn latency from speech end to the first audio of the reply. Barge-in cancels audio already in flight. A misheard phone number is refused instead of saved.
 
-`LiveKit` `Deepgram` `Groq` `FastAPI` `React` `WebRTC`
+[Live demo](https://vocal-frontend-hmmu.onrender.com/) · `LiveKit` `Deepgram` `Groq` `FastAPI` `React` `WebRTC`
 
 ### [Quantitative Finance RAG](https://github.com/Harshalzarikar/finance-rag)
 
@@ -37,7 +37,7 @@ Ask a question over quantitative finance papers and get an answer that cites the
 
 Tenants stay isolated across the database, the vector store, and a semantic cache, so one firm cannot be served another firm's answer.
 
-[Live demo](https://huggingface.co/spaces/zarikarharry1412/finance-rag-api) · `FastAPI` `Qdrant` `Postgres` `Redis` `React`
+`FastAPI` `Qdrant` `Postgres` `Redis` `React`
 
 ### [Sales email agent](https://github.com/Harshalzarikar/sales-agent)
 
@@ -63,4 +63,4 @@ Inbound sales mail runs through a small team of agents: classify it, research th
 
 ## Contact
 
-[linkedin.com/in/harshal-zarikar-182536209](https://www.linkedin.com/in/harshal-zarikar-182536209/)
+[vocal-frontend-hmmu.onrender.com](https://vocal-frontend-hmmu.onrender.com/) · [linkedin.com/in/harshal-zarikar-182536209](https://www.linkedin.com/in/harshal-zarikar-182536209/)
