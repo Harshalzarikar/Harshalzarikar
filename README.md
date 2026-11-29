@@ -14,7 +14,7 @@
   &nbsp;·&nbsp;
   <a href="https://voice-agent-1-cvzd.onrender.com/"><strong>Voice demo</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/harshalzarikar"><strong>LinkedIn</strong></a>
+  <a href="https://www.linkedin.com/in/harshal-zarikar-182536209/"><strong>LinkedIn</strong></a>
 </p>
 
 ---
@@ -63,4 +63,4 @@ Inbound sales mail runs through a small team of agents: classify it, research th
 
 ## Contact
 
-[linkedin.com/in/harshalzarikar](https://www.linkedin.com/in/harshalzarikar)
+[linkedin.com/in/harshal-zarikar-182536209](https://www.linkedin.com/in/harshal-zarikar-182536209/)
