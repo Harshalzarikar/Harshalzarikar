@@ -46,6 +46,12 @@ Inbound sales mail runs through a small team of agents: classify it, research th
 | [**Interview assistant**](https://github.com/Harshalzarikar/interview_assistant) | Live voice mock interviews. After the call, a report scores communication, technical depth, problem solving, clarity, and confidence. |
 | [**VoiceAI**](https://github.com/Harshalzarikar/voice-agent) | Earlier voice platform where each agent keeps its own personality. [Demo](https://voice-agent-1-cvzd.onrender.com/) · Django, FastAPI, React. |
 
+## Open source
+
+### [AI Connect](https://github.com/tensorpass/aiconnect/pull/89)
+
+Chrome on Android with Desktop site on sends a Linux computer's user agent, so the install route offered the Chrome Web Store. A phone cannot add that extension. [Pull request #89](https://github.com/tensorpass/aiconnect/pull/89) was merged into [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect): the route reads `navigator.platform`, which Android Chromium freezes to `Linux armv81`, and offers the TensorPass app. Linux computers and Chromebooks still get the Web Store.
+
 ## Stack
 
 | | |
