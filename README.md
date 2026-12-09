@@ -48,9 +48,9 @@ Inbound sales mail runs through a small team of agents: classify it, research th
 
 ## Open source
 
-### [AI Connect](https://github.com/tensorpass/aiconnect/pull/89)
+### [AI Connect](https://github.com/tensorpass/aiconnect)
 
-Chrome on Android with Desktop site on sends a Linux computer's user agent, so the install route offered the Chrome Web Store. A phone cannot add that extension. [Pull request #89](https://github.com/tensorpass/aiconnect/pull/89) was merged into [tensorpass/aiconnect](https://github.com/tensorpass/aiconnect): the route reads `navigator.platform`, which Android Chromium freezes to `Linux armv81`, and offers the TensorPass app. Linux computers and Chromebooks still get the Web Store.
+[Pull request #89](https://github.com/tensorpass/aiconnect/pull/89) is merged. Chrome on Android with Desktop site on was sent to the Chrome Web Store, where a phone cannot add an extension. The route now reads `navigator.platform`. Android Chromium reports `Linux armv81`, so those visitors get the TensorPass app. Linux computers and Chromebooks still get the Web Store.
 
 ## Stack
 
